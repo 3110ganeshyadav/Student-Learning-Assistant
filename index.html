@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Learning Assistant</title>
+  <meta name="theme-color" content="#102657">
+  <meta name="description" content="Explore concepts, build revision notes, take interactive quizzes and plan a week of study.">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="icons.js"></script>
+  <script defer src="lessons.js"></script>
+  <script defer src="study.js"></script>
+  <script defer src="answers.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to workspace</a>
+<aside id="sidebar" aria-label="Study menu"></aside>
+<div id="overlay" data-act="closeNav"></div>
+<header id="top"></header>
+<main id="main" tabindex="-1"></main>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div id="toast" role="status"></div>
+<noscript>Enable JavaScript to use the Student Learning Assistant.</noscript>
+</body></html>

@@ -1,0 +1,49 @@
+STUDENT LEARNING ASSISTANT
+CSP major project • Quick start
+
+OPEN IT ON WINDOWS
+
+1. Right-click the downloaded ZIP and select Extract All.
+2. Open the extracted project folder.
+3. Double-click index.html and use Chrome or Edge. Keep the folders together.
+
+You can use the 30 built-in lessons, your own study text, practice quizzes
+and the planner without internet, an account or an API key.
+
+TWO-MINUTE CLASSROOM DEMO
+
+1. On Dashboard, type "Java lo inheritance ante enti?" and choose Explain.
+   Read the example and the Telugu recap.
+2. Choose Make notes. Use Edit notes to add one point from class and save.
+   You can also download the notes as a text file.
+3. In Quiz Generator, select DBMS. Click Start quiz and answer the three
+   questions. Use See results, then Retry missed if there were mistakes.
+4. Open Study Planner and choose Try example. Untick one weekday. With
+   90 minutes and six study days the week should total 540 minutes.
+   Choose Create study plan and tick a session. Reopen Dashboard to see
+   the progress. The current plan stays in this browser.
+5. Open Saved items to show the notes you edited. On a phone use the
+   menu at the top left.
+
+TRY ANY SUBJECT
+
+Paste a short passage into Paste study text in Notes Generator. The offline
+tool extracts important sentences. Select Take quiz to practice missing
+words from the same material. For a new explanation, select Use AI.
+
+AI OPTIONS
+
+The optional Qwen model downloads separately, about 550 MB over Wi-Fi.
+Use a laptop, keep the tab open and allow time for generation.
+The README explains the optional Python launcher, Ollama and OpenAI.
+Never paste an API key into the topic or study text fields.
+Check important answers with your textbook.
+
+TELUGU QUICK GUIDE
+
+ZIP ni Extract All chesi index.html open chey. Browse topics lo subject
+choose chesthe explanation vasthundi. Make notes tho revision points,
+Take quiz tho questions vasthayi. Plan revision tho week schedule prepare
+cheyyachu. Internet lenappudu built-in topics leda class notes use chey.
+
+Read VIVA.txt for the short presentation and practice questions.
